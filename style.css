@@ -1,0 +1,37 @@
+* {
+  margin: 0px;
+  padding: 0px;
+}
+
+.beers {
+  width: 100%;
+  height: 100%;
+}
+.undsen {
+  position: relative;
+}
+.text {
+  position: absolute;
+  color: white;
+  font-size: 96px;
+  font-family: "Manrope", sans-serif;
+  font-weight: 800;
+  background-color: rgba(0, 0, 0, 0.5);
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-shadow: 1px 1px 1px #000000;
+}
+.buttons {
+  position: absolute;
+}
+.play-button {
+  width: 100px;
+  height: 50px;
+}
+.pause-button {
+  width: 100px;
+  height: 50px;
+}
